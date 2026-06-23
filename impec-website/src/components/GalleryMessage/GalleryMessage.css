@@ -1,0 +1,73 @@
+.gallery-message-container {
+    width: 80%;
+    justify-self: center;
+    padding: 20px 50px 80px 50px;
+    background-color:rgb(250, 249, 249, .3);
+    border-radius: 10px;
+}
+
+.gallery-message-container h3 {
+    font-family: "Oswald";
+    font-size: 2.5rem;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 30px;
+}
+
+.gallery-message-container p {
+    width: 80%;
+    display: flex;
+    justify-self: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+@media (max-width: 1200px) {
+    .gallery-message-container {
+        width: 90%;
+    }
+
+    .gallery-message-container h3 {
+        font-size: 2.2rem;
+    }
+
+    .gallery-message-container p {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 780px) {
+    .gallery-message-container {
+        width: 95%;
+        padding-bottom: 25px;
+    }
+
+    .gallery-message-container h3 {
+        font-size: 1.6rem;
+    }
+
+    .gallery-message-container p {
+        font-size: .8rem;
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-message-container {
+        width: 100%;
+        background-color: transparent;
+        padding-bottom: 15px;
+    }
+
+    .gallery-message-container h3 {
+        font-size: 1rem;
+    }
+
+    .gallery-message-container p {
+        font-size: .6rem;
+        width: 95%;
+    }
+}

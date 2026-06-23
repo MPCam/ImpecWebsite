@@ -1,0 +1,83 @@
+.promise-box-container {
+    width: 80%;
+    justify-self: center;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+.promise-box {
+    display: flex;
+    background-color: #02A69C;
+    margin-bottom: 10px;
+    padding: 20px 30px;
+    border-radius: 10px;
+}
+
+.promise-box h3 {
+    display: flex;
+    align-self: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 2.5rem;
+    padding-right: 30px;
+    border-right: .1rem solid black;
+}
+
+.promise-box p {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+    padding-left: 25px;
+    align-self: center;
+}
+
+@media (max-width: 1200px) {
+    .promise-box-container {
+        width: 90%;
+    }
+
+    .promise-box h3 {
+        font-size: 2.2rem;
+    }
+
+    .promise-box p {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 780px) {
+    .promise-box-container {
+        width: 95%;
+        padding-top: 30px;
+        padding-bottom: 10px;
+    }
+
+    .promise-box h3 {
+        font-size: 1.6rem;
+    }
+
+    .promise-box p {
+        font-size: .8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .promise-box-container {
+        width: 100%;
+        padding-top: 10px;
+        padding-bottom: 2px;
+    }
+
+    .promise-box {
+        border-radius: 0;
+    }
+
+    .promise-box h3 {
+        font-size: 1rem;
+    }
+
+    .promise-box p {
+        font-size: .6rem;
+    }
+}
+

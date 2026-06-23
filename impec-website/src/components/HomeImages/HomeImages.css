@@ -1,0 +1,50 @@
+.home-images-container {
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-self: center;
+    justify-content: space-evenly;
+    gap: 10px;
+    padding: 50px 0;
+}
+
+.home-images-container img {
+    width: 260px;
+    border: .3rem solid white;
+}
+
+@media (max-width: 1200px) {
+    .home-images-container {
+        width: 90%;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .home-images-container img {
+        width: 260px;
+    }
+}
+
+@media (max-width: 780px) {
+    .home-images-container {
+        width: 95%;
+        padding-top: 25px;
+        padding-bottom: 25px;
+    }
+
+    .home-images-container img {
+        width: 260px;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-images-container {
+        width: 95%;
+        padding-top: 20px;
+        padding-bottom: 10px;
+    }
+
+    .home-images-container img {
+        width: 180px;
+    }
+}

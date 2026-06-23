@@ -1,0 +1,67 @@
+.contact-message-container {
+    width: 80%;
+    border-right: .1rem solid #02A69C;
+    padding-right: 20px;
+}
+
+.contact-message-container h3 {
+    font-family: "Oswald";
+    display: flex;
+    justify-self: center;
+    text-align: center;
+    font-size: 2.5rem;
+    padding-bottom: 30px;
+}
+
+.contact-message-container p {
+    font-family: "Poppins";
+    font-weight: 400;
+    width: 100%;
+    display: flex;
+    justify-self: center;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+@media (max-width: 1200px) {
+    .contact-message-container {
+        width: 70%;
+    }
+
+    .contact-message-container h3 {
+        font-size: 2.2rem;
+    }
+
+    .contact-message-container p {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 780px) {
+    .contact-message-container h3 {
+        font-size: 1.6rem;
+    }
+
+    .contact-message-container p {
+        font-size: .8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-message-container {
+        width: 100%;
+        border-bottom: .1rem solid #02A69C;
+        border-right: none;
+        text-align: center;
+        padding-right: 0;
+        padding-bottom: 20px;
+    }
+
+    .contact-message-container h3 {
+        font-size: 1.4rem;
+    }
+
+    .contact-message-container p {
+        font-size: .8rem;
+    }
+}

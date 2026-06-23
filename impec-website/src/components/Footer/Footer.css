@@ -1,0 +1,33 @@
+.footer-container {
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    background-color: #231F20;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+.f-card { display: flex; justify-content: center; align-items: center; width: 30%; }
+
+.f-logo-name { width: 100%; max-width: 250px; height: auto; }
+
+.insta-logo { width: 100%; max-width: 100px; height: auto; }
+
+.facebook-logo { width: 100%; max-width: 100px; height: auto; }
+
+.copy-right { font-family: "Poppins", sans-serif; font-weight: 400; color: #02A69C; font-size: .8em; }
+
+.icons { display: flex; justify-content: flex-end; margin-left: auto; padding-right: 20px; gap: 20%; }
+
+@media (max-width: 780px) {
+    .f-logo-name { width: 100%; max-width: 125px; height: auto; }
+
+    .insta-logo { width: 100%; max-width: 30px; height: auto; }
+
+    .facebook-logo { width: 100%; max-width: 30px; height: auto; }
+
+    .copy-right { font-size: .6rem; text-align: center; }
+}

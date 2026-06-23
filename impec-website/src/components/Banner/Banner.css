@@ -1,0 +1,75 @@
+.banner-container {
+    max-height: 1200px;
+}
+
+.banner-image {
+    width: 100%;
+    object-fit: cover;
+    position: relative;
+}
+
+.banner-inside-container {
+    width: 40%;
+    position: absolute;
+    top: 12%;
+}
+
+.h-design {
+    display: flex;
+    justify-self: center;
+    width: 100%;
+}
+
+.banner-btn {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    width: 80%;
+    font-size: 2.3rem;
+    display: block;
+    margin: auto;
+    background-color: black;
+    color: #02A69C;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.banner-btn:hover { color: white; }
+a:link { text-decoration: none; }
+
+@media (max-width: 1200px) {
+    .h-design {
+        width: 85%;
+    }
+
+    .banner-btn {
+        font-size: 1.5rem;
+    }
+
+    .banner-inside-container {
+        width: 40%;
+        position: absolute;
+        top: 12%;
+    }
+}
+
+@media (max-width: 780px) {
+    .banner-btn {
+        font-size: 1rem;
+    }
+
+    .banner-inside-container {
+        width: 50%;
+        position: absolute;
+        top: 7%;
+    }
+
+    .h-design {
+        width: 70%;
+    }
+}
+
+@media (max-width: 480px) {
+    .banner-btn {
+        font-size: .8rem;
+    }
+}

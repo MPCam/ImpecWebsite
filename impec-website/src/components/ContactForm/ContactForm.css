@@ -1,0 +1,133 @@
+.contact-form-container {
+    width: 80%;
+    padding-left: 20px;
+}
+
+.contact-form-container label {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 2rem;
+    display: flex;
+}
+
+.contact-form-container input {
+    width: 60%;
+    display: flex;
+    justify-content: flex-end; 
+    margin-left: auto;
+    font-size: 1.5rem;
+    border: .2rem solid #02A69C;
+}
+
+.contact-form-container textarea {
+    border: .2rem solid #02A69C;
+    width: 100%;
+    display: flex;
+    justify-self: center;
+    margin-top: 20px;
+}
+
+.contact-form-container button {
+    font-family: "Oswald";
+    font-size: 2.5rem;
+    display: flex;
+    justify-self: center;
+    margin-top: 20px;
+    padding: 10px 40px;
+    border: .15rem solid black;
+    border-radius: 10px;
+    background-color: #02A69C;
+    color: white;
+
+}
+
+.dom-body {
+    font-family: "Oswald";
+    width: 60%;
+    font-size: 3rem;
+    padding-left: 50px;
+    text-align: center;
+    align-self: center;
+}
+
+@media (max-width: 1200px) {
+    .contact-form-container label {
+        font-size: 1.3rem;
+    }
+
+    .contact-form-container input {
+        font-size: 1.3rem;
+    }
+
+    .contact-form-container button {
+        font-size: 2rem;
+    }
+
+    .dom-body {
+        width: 100%;
+        font-size: 2.5rem;
+        padding-left: 20px;
+        align-self: center;
+    }
+}
+
+@media (max-width: 780px) {
+    .contact-form-container {
+        width: 100%;
+    }
+
+    .contact-form-container label {
+        font-size: .9rem;
+    }
+
+    .contact-form-container input {
+        font-size: .9rem;
+    }
+
+    .contact-form-container button {
+        font-size: 1.2rem;
+        padding: 10px 20px;
+    }
+
+    .contact-form-container textarea {
+        height: 180px;
+    }
+
+    .dom-body {
+        width: 100%;
+        font-size: 1.5rem;
+        padding-left: 10px;
+        align-self: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-form-container {
+        padding-top: 20px;
+    }
+
+    .contact-form-container label {
+        font-size: 1rem;
+    }
+
+    .contact-form-container input {
+        font-size: 1rem;
+    }
+
+    .contact-form-container button {
+        font-size: 1rem;
+        padding: 10px 20px;
+    }
+
+    .contact-form-container textarea {
+        height: 160px;
+    }
+
+    .dom-body {
+        width: 100%;
+        font-size: 1.2rem;
+        padding-bottom: 100px;
+        padding-top: 100px;
+        padding-left: 0;
+    }
+}

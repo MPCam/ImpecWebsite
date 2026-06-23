@@ -1,0 +1,66 @@
+.review-box {
+    justify-self: center;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 100px;
+}
+
+.review-box h3 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 2.5rem;
+    color: white;
+    padding-bottom: 20px;
+}
+
+.review-box p {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+    color: white;
+}
+
+@media (max-width: 1200px) {
+    .review-box {
+        padding-top: 40px;
+        padding-bottom: 80px;
+    }
+    
+    .review-box h3 {
+        font-size: 2.2rem;
+    }
+
+    .review-box p {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 780px) {
+    .review-box {
+        padding-top: 30px;
+        padding-bottom: 60px;
+    }
+    
+    .review-box h3 {
+        font-size: 1.6rem;
+    }
+
+    .review-box p {
+        font-size: .8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .review-box {
+        padding-top: 20px;
+        padding-bottom: 40px;
+    }
+    
+    .review-box h3 {
+        font-size: 1rem;
+    }
+
+    .review-box p {
+        font-size: .6rem;
+    }
+}
